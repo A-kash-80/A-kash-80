@@ -78,62 +78,66 @@
 ---
 
 <!-- Featured Projects -->
-\<h2 align="center">Featured Projects\</h2>
+<h2 align="center">Featured Projects</h2>
 
-\<table width="100%">
-\<tr>
-\<td width="50%" align="center" valign="top">
+<table width="100%">
+<tr>
+<td width="50%" align="center" valign="top">
 
-### FindMyStay
+<h3>FindMyStay</h3>
 
 Full-stack accommodation platform for finding and managing stays.
 
-\<br/>
+<br/><br/>
 
-\<img src="[https://img.shields.io/badge/MERN-Stack-47A248?style=for-the-badge](https://img.shields.io/badge/MERN-Stack-47A248?style=for-the-badge)"/>
+<img src="https://img.shields.io/badge/MERN-Stack-47A248?style=for-the-badge"/>
 
-\</td>
+</td>
 
-\<td width="50%" align="center" valign="top">
+<td width="50%" align="center" valign="top">
 
-### AgroChain
+<h3>AgroChain</h3>
 
 Blockchain-based agriculture supply chain management application.
 
-\<br/>
+<br/><br/>
 
-\<img src="[https://img.shields.io/badge/Ethereum-Solidity-627EEA?style=for-the-badge](https://img.shields.io/badge/Ethereum-Solidity-627EEA?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/Hardhat-FFF100?style=for-the-badge&logo=hardhat&logoColor=black](https://img.shields.io/badge/Hardhat-FFF100?style=for-the-badge\&logo=hardhat\&logoColor=black)"/>
+<img src="https://img.shields.io/badge/Ethereum-Solidity-627EEA?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Hardhat-FFF100?style=for-the-badge&logo=hardhat&logoColor=black"/>
 
-\</td> \</tr>
+</td>
+</tr>
 
-\<tr> \<td width="50%" align="center" valign="top">
+<tr>
+<td width="50%" align="center" valign="top">
 
-### Cookpedia
+<h3>Cookpedia</h3>
 
 Recipe-sharing web application with recipe management features.
 
-\<br/>
+<br/><br/>
 
-\<img src="[https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge\&logo=angular\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge\&logo=bootstrap\&logoColor=white)"/>
+<img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white"/>
+<img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white"/>
 
-\</td>
+</td>
 
-\<td width="50%" align="center" valign="top">
+<td width="50%" align="center" valign="top">
 
-### ArchFlow AI
+<h3>ArchFlow AI</h3>
 
 AI-powered system architecture design platform for creating, editing, visualizing and sharing software architecture diagrams.
 
-\<br/>
+<br/><br/>
 
-\<img src="[https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white](https://img.shields.io/badge/Next.js-000000?style=for-the-badge\&logo=nextdotjs\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge\&logo=mongodb\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/React_Flow-FF0072?style=for-the-badge](https://img.shields.io/badge/React_Flow-FF0072?style=for-the-badge)"/>
+<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
+<img src="https://img.shields.io/badge/React_Flow-FF0072?style=for-the-badge"/>
 
-\</td>
-\</tr>
-\</table>
+</td>
+</tr>
+</table>
 
 ---
 
